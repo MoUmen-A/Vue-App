@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"] // Alias for the src directory
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
